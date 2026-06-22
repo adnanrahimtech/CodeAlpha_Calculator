@@ -11,7 +11,6 @@ A fully functional, modern calculator web application built with vanilla JavaScr
 - [Project Structure](#project-structure)
 - [How It Works](#how-it-works)
 - [Contributing](#contributing)
-- [License](#license)
 
 ## ✨ Features
 
